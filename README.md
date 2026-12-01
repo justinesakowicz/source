@@ -129,7 +129,7 @@ codex plugin marketplace add justinesakowicz/source
 codex plugin add source@source-skills
 ```
 
-Then run `codex` inside your Source folder and say **build my Source**. Installed this way, the skill is listed as `source:source`. To get updates when this repo changes, run `codex plugin marketplace upgrade`. [VERIFY: whether `$source:source` starts it directly, and whether the upgrade also refreshes the installed plugin.]
+Then run `codex` inside your Source folder and say **build my Source**. Installed this way, the skill is listed as `source:source`. To get updates when this repo changes, run `codex plugin marketplace upgrade`; it refreshes the installed plugin too. [VERIFY: whether `$source:source` starts it directly.]
 
 ### Copy the skill folder yourself
 
@@ -151,7 +151,7 @@ cp -R source/skills/source ~/.agents/skills/
 
 You should end up with `~/.agents/skills/source/SKILL.md`. Codex usually picks up a new skill on its own; if it doesn't, restart it. Type `/skills` to check it's listed. To start, run `codex` inside your Source folder and say **build my Source**, or type `$source`.
 
-Or ask Codex's built-in installer: `$skill-installer install https://github.com/justinesakowicz/source/tree/main/skills/source`. [VERIFY: the installer saves to `~/.codex/skills`; confirm current Codex still reads that folder.]
+Or ask Codex's built-in installer: `$skill-installer install https://github.com/justinesakowicz/source/tree/main/skills/source`. It saves the skill to `~/.codex/skills/source`.
 
 ### Claude Cowork
 

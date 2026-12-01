@@ -21,7 +21,7 @@ Section numbers are the interview's (`interview.md`); "3.2" is section 3, questi
 | 10 | `10-decisions-and-learnings.md` | `templates/10-decisions-and-learnings.md` | 12.8, plus every call made in Phase 4 |
 | 11 | `11-visual-identity.md` | `templates/11-visual-identity.md` | 11 Visual Identity, Phase 4 steps 4-5 |
 
-Phase 4 also makes `brand/visual-audit.html` from `templates/visual-audit.html` (step 4) and, for a light refresh or full overhaul, `brand/design-brief.md` (step 5). Neither is part of a Source file, and neither are the working files `status.md`, `interview-notes.md` and `existing-materials.md`. The audit is the only HTML the skill makes. Fill every `{{...}}` placeholder, repeat each `REPEAT` block once per item, and remove the comments.
+Phase 4 also makes `brand/visual-audit.html` from `templates/visual-audit.html` (step 4) and, for a light refresh or full overhaul, `brand/design-brief.md` (step 5), plus `brand/style-board.html` on Codex or Claude Code in a terminal. Neither is part of a Source file, and neither are the working files `status.md`, `interview-notes.md` and `existing-materials.md`. The audit is the only HTML the skill makes. Fill every `{{...}}` placeholder, repeat each `REPEAT` block once per item, and remove the comments.
 
 Keep every heading the template names. A section with nothing to fill goes to that file's open gaps, never filler.
 

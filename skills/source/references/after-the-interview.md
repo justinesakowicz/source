@@ -185,7 +185,7 @@ Show it, then ask:
 5. Their logo: attach it from `brand/`; never redraw or recolor it, and a palette that clashes with it gives way.
 6. What to make: a palette of 4-6 colors, each with a job and contrast that passes (body text at least 4.5 to 1, large text and buttons at least 3 to 1); a headline and a body font, free for commercial use; the top of their homepage; one social post; an email header. Use real lines from 08 and their approved samples, never placeholder text.
 
-Then say, filled in for their platform:
+What comes next depends on the platform. **Codex, or Claude Code in a terminal:** there's no `/design` there, so follow "Build the look here" below instead of this message. **Claude Code (desktop app), Cowork and chat apps:** say, filled in for their platform:
 
 "Your design brief is in your brand folder. Take it to a design tool and make your look there. Pick one:
 - **Claude Design.** In the Code tab of the Claude desktop app, type `/design make my look from brand/design-brief.md, using my logo in brand/` and open the link it gives you. If `/design` doesn't work for you, go to the Cowork tab, click Design, and attach the brief and your logo. Change anything you like there, then export it as a PDF or HTML into your brand folder.
@@ -198,11 +198,18 @@ When you have a look you like, come back to this folder and say "update my visua
 
 Reviewer note, never said to the buyer: `[VERIFY: /design in the Claude Code desktop app accepts this prompt and the file references, on the plans buyers will have; the Cowork Design tab path matches its current interface.]`
 
+**Build the look here (Codex, or Claude Code in a terminal).** Turn the brief into a page they react to, in this session:
+1. Make `brand/style-board.html` from the brief: one self-contained page, fonts loaded from Google Fonts, everything else inline. Full overhaul: two directions side by side, labelled A and B, each a different take on the feeling in the brief. Light refresh: one direction that keeps everything on the brief's "has to stay" list.
+2. Each direction shows: the palette (4-6 swatches, each with its hex code, its job and its contrast ratio; body text at least 4.5 to 1, large text and buttons at least 3 to 1); the headline and body fonts by name, from Google Fonts only so they're free for commercial use; the top of their homepage with their logo from `brand/` (never redrawn or recolored); one square social post; an email header. Use real lines from 08 and their approved samples, never placeholder text.
+3. Open it (see "How to show a page" in step 4) and say: "Your design brief is in your brand folder, and here's your look built from it[, in two directions]. [Which is closer?] Point at what's off: a color, a font, how the top of the homepage feels. I'll change it right here."
+4. Revise the page from their notes and open it again. When they say it's right, show back for a yes: the palette (name, hex code, job for each color), the fonts, and any contrast fixes.
+5. On a yes, write 11's direction from it (not "Being designed"), and say: "Your look is in your Source. To take it further, send your brief and brand/style-board.html to a designer, or bring a design back any time and say "update my visual identity.""
+
 Skipped section 11: 11 keeps their current look as recorded in Phase 3; mention once that they can say "update my visual identity" any time.
 
 ## Phase 4, step 6: Update the files and hand over
 
-Every pick updates its file: 07 (steps 1-2), 08 (step 3), 11 (steps 4-5; with a brief, mark 11's direction "Being designed from brand/design-brief.md"), and 10 (one dated line under "Decisions: settled, do not reopen" for each call they made in this phase). If 00 summarizes anything that changed (the core message, what's live, the look), update those lines too. Update each file's "Last updated." Clear the "Set in Phase 4" and "Chosen in Phase 4" lines and their open gaps. [Chat apps: give the updated files as downloads, or one code block each.]
+Every pick updates its file: 07 (steps 1-2), 08 (step 3), 11 (steps 4-5; with a brief, mark 11's direction "Being designed from brand/design-brief.md", unless they approved a look on the style board), and 10 (one dated line under "Decisions: settled, do not reopen" for each call they made in this phase). If 00 summarizes anything that changed (the core message, what's live, the look), update those lines too. Update each file's "Last updated." Clear the "Set in Phase 4" and "Chosen in Phase 4" lines and their open gaps. [Chat apps: give the updated files as downloads, or one code block each.]
 
 Rewrite `status.md` with `Phase 4: complete.`
 

@@ -11,7 +11,7 @@ Read this when: laying out a sales or landing page or a website; planning an ad'
 
 ## Visual identity: where it stands
 - Have one: [yes / partly / not yet] / Reviewed: [yes / skipped, current look recorded as is] / Founder likes it: [their words] / Direction: [keep / light refresh / full overhaul; "Being designed from brand/design-brief.md" until they bring a design back] / Must stay: [their words]
-- Pages: brand/visual-audit.html [and brand/design-brief.md]
+- Pages: brand/visual-audit.html [and brand/design-brief.md] [and brand/style-board.html]
 
 ## Visual identity: what the audit found
 - Consistent: / Mixed: / Inconsistent: [logo, fonts, palette, color usage, imagery, one line each]
