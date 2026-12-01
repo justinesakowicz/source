@@ -1,0 +1,20 @@
+{
+  "name": "source-skills",
+  "interface": {
+    "displayName": "SOURCE"
+  },
+  "plugins": [
+    {
+      "name": "source",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

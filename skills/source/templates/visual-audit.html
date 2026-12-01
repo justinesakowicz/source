@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{BUSINESS}} visual audit</title>
+<!--
+  HOW TO FILL THIS TEMPLATE (Phase 4, step 4: the visual audit)
+  - Save the filled copy as brand/visual-audit.html in their Source folder.
+  - Replace every {{...}} placeholder. Search for "{{" when done; none may remain.
+  - Each block between a "REPEAT:name" comment and its "END:name" comment is one item. Copy it once per
+    item (once per asset, per scorecard row, per color, and so on), then delete the REPEAT and END lines.
+  - STATUS is exactly one of: consistent, mixed, inconsistent (lowercase; it sets the badge color).
+  - Hex codes read off a screenshot get "(est.)" after them in HEX_NOTE. Hex codes they gave you get "(yours)".
+  - SHARE is a whole number, the rough percent of their material that color covers. Shares add up to about 100.
+  - Contrast: compute each ratio with a short script (WCAG relative luminance). RESULT is "passes" or "too low".
+    Body text needs 4.5 to 1; large headlines and buttons need 3 to 1.
+  - Describe what you saw. Name what holds together as plainly as what doesn't. Never judge their taste.
+  - Use what they said they love and hate about each piece (section 11, screen 1) in ASSET_NOTE and the working / isn't lists.
+  - Logo: this page lives in brand/, so point LOGO_FILE at the logo's file name alone (e.g. logo.svg). Never redraw or recolor it.
+    No logo: delete the <img> and write "No logo yet" in LOGO_NOTE.
+  - Delete these comments when done.
+-->
+<style>
+  :root { --bg: #f5f4f0; --panel: #ffffff; --ink: #1c1c1a; --muted: #5f5f5a; --line: #dddad2;
+          --ok: #1f6b3a; --ok-bg: #e5f2e8; --mid: #7a5300; --mid-bg: #fbf0d6; --bad: #9b2c1f; --bad-bg: #fbe5e1; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; overflow-x: hidden; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { display: flex; flex-wrap: wrap; gap: 16px 24px; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); padding-bottom: 20px; }
+  header img { max-height: 60px; max-width: min(260px, 100%); }
+  header h1 { margin: 0; font-size: 14px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  .summary { font-size: clamp(20px, 3vw, 26px); line-height: 1.35; margin: 28px 0 8px; max-width: 46ch; }
+  .sub { color: var(--muted); margin: 0 0 32px; }
+  h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 40px 0 12px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: 12px; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; min-width: 0; }
+  .card b { display: block; }
+  .card small { color: var(--muted); overflow-wrap: anywhere; }
+  table { width: 100%; border-collapse: collapse; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  td, th { text-align: left; vertical-align: top; padding: 10px 12px; border-top: 1px solid var(--line); font-size: 15px; }
+  th { border-top: 0; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 9px; border-radius: 99px; white-space: nowrap; }
+  .badge.consistent { background: var(--ok-bg); color: var(--ok); }
+  .badge.mixed { background: var(--mid-bg); color: var(--mid); }
+  .badge.inconsistent { background: var(--bad-bg); color: var(--bad); }
+  .bar { display: flex; height: 44px; border-radius: 10px; overflow: hidden; border: 1px solid var(--line); margin-bottom: 12px; }
+  .bar span { display: block; min-width: 4px; }
+  .swatch { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 12px; align-items: start; }
+  .chip { width: 52px; height: 52px; border-radius: 10px; border: 1px solid var(--line); }
+  .font-sample { font-size: 28px; line-height: 1.15; margin: 6px 0; overflow-wrap: anywhere; }
+  .pair { display: inline-block; padding: 6px 10px; border-radius: 8px; font-weight: 600; margin-bottom: 6px; border: 1px solid var(--line); }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 12px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  .choice { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+  .choice .card b { font-size: 18px; margin-bottom: 4px; }
+  .ask { margin-top: 28px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
+  footer { margin-top: 28px; font-size: 13px; color: var(--muted); }
+  @media (max-width: 600px) { td, th { padding: 8px; font-size: 14px; } .wrap { padding-top: 20px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img src="{{LOGO_FILE}}" alt="{{BUSINESS}} logo">
+    <h1>Visual audit · {{BUSINESS}} · {{DATE}}</h1>
+  </header>
+
+  <!-- One or two plain sentences: what holds the brand together today, and what pulls it apart. -->
+  <p class="summary">{{SUMMARY}}</p>
+  <p class="sub">{{ASSET_COUNT}} things reviewed. Hex codes marked (est.) were read off a screen, so they're close, not exact.</p>
+
+  <h2>What I looked at</h2>
+  <div class="grid">
+    <!-- REPEAT:asset -->
+    <div class="card"><b>{{ASSET_NAME}}</b><small>{{ASSET_SOURCE}}</small><p style="margin:8px 0 0">{{ASSET_NOTE}}</p></div>
+    <!-- END:asset -->
+  </div>
+
+  <h2>Scorecard</h2>
+  <table>
+    <tr><th>Element</th><th>Status</th><th>What I saw</th></tr>
+    <!-- Rows in this order: Logo, Fonts, Palette, Color usage, Imagery. Add Layout or Tone if useful. -->
+    <!-- REPEAT:score -->
+    <tr><td><b>{{ELEMENT}}</b></td><td><span class="badge {{STATUS}}">{{STATUS}}</span></td><td>{{FINDING}}</td></tr>
+    <!-- END:score -->
+  </table>
+
+  <h2>Colors as they're used now</h2>
+  <div class="bar" role="img" aria-label="How much of the material each color covers">
+    <!-- REPEAT:share -->
+    <span style="background: {{HEX}}; flex: {{SHARE}}" title="{{HEX}} {{SHARE}}%"></span>
+    <!-- END:share -->
+  </div>
+  <div class="grid">
+    <!-- REPEAT:color -->
+    <div class="card swatch"><div class="chip" style="background: {{HEX}}"></div>
+      <div><b>{{HEX}} {{HEX_NOTE}}</b><small>About {{SHARE}}% · seen on: {{SEEN_ON}}</small><p style="margin:6px 0 0">Job it does now: {{JOB_NOW}}</p></div></div>
+    <!-- END:color -->
+  </div>
+
+  <h2>Fonts as they're used now</h2>
+  <div class="grid">
+    <!-- FONT_CSS is a CSS font stack that looks like the font you saw, using system fonts, e.g. "Brush Script MT", cursive -->
+    <!-- REPEAT:font -->
+    <div class="card"><b>{{FONT_NAME}}</b><p class="font-sample" style="font-family: {{FONT_CSS}}">{{FONT_SAMPLE}}</p><small>{{FONT_WHERE}}</small></div>
+    <!-- END:font -->
+  </div>
+
+  <h2>The logo across your material</h2>
+  <div class="card"><p style="margin:0">{{LOGO_NOTE}}</p></div>
+
+  <h2>Can people read it?</h2>
+  <div class="grid">
+    <!-- REPEAT:contrast -->
+    <div class="card"><span class="pair" style="color: {{FG}}; background: {{BG}}">{{PAIR_LABEL}}</span><br><b>{{RATIO}} to 1, {{RESULT}}</b><small>{{PAIR_WHERE}}</small></div>
+    <!-- END:contrast -->
+  </div>
+
+  <div class="cols">
+    <div><h2>What's working</h2><div class="card"><ul>
+      <!-- REPEAT:working -->
+      <li>{{POINT}}</li>
+      <!-- END:working -->
+    </ul></div></div>
+    <div><h2>What isn't</h2><div class="card"><ul>
+      <!-- REPEAT:notworking -->
+      <li>{{POINT}}</li>
+      <!-- END:notworking -->
+    </ul></div></div>
+  </div>
+
+  <h2>Your call</h2>
+  <div class="choice">
+    <div class="card"><b>Keep it</b>Same logo, colors and fonts. I give each color one job, set the type sizes, and fix anything hard to read.</div>
+    <div class="card"><b>Light refresh</b>Same feel. The weak parts get fixed or swapped, and whatever you say has to stay, stays. You'll see three options.</div>
+    <div class="card"><b>Full overhaul</b>A new look built from your answers: colors, fonts, motion, examples. Your logo stays unless you say otherwise. You'll see three options.</div>
+  </div>
+  <div class="ask"><b>Answer in the chat:</b> do you like what you see? What do you love, and what makes you wince? Then pick one: keep it, a light refresh, or a full overhaul.</div>
+
+  <footer>Made by your SOURCE interview from what you shared. Your logo is shown exactly as you gave it.</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "source-skills",
+  "description": "A free interview skill that builds your Source: plain markdown files any AI reads before doing marketing for your business.",
+  "owner": {
+    "name": "Justine Sakowicz"
+  },
+  "plugins": [
+    {
+      "name": "source",
+      "source": "./",
+      "description": "An interview that turns what you know about your business into your Source, a set of marketing files, plus the main instructions file for your marketing agent."
+    }
+  ]
+}
