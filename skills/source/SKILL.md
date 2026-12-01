@@ -25,7 +25,10 @@ Check in this order and take the first that fits.
 
    Follow "Phase 4" in `references/after-the-interview.md`, from step 0. Never restart the interview or re-ask anything already in their files. If `status.md` shows Phase 3 isn't complete, follow "Resume" instead. If there is no `status.md` and no Source files to read, ask them once to start a new session with their Source folder picked (see "Platform wording"), or to attach the files, `status.md` and `existing-materials.md`.
 3. **Update Source file.** "Update Source file" (or "update brain file") with a file number, like "update Source file 04," or a Source file attached with "update": follow "Update mode" in `references/after-the-interview.md`. "Add a segment," "change my never-do list" and "change how you work with me" have their own sections under "Other modes" there.
-4. **Update my visual identity,** or "update Source file 11" with no visual identity worked out yet: run section 11 of `references/interview.md` on its own, then Phase 4 steps 4-5, then update 11 (see "Update mode"). If they come back with a design they made from their design brief, follow "Bring back a design" under "Other modes."
+4. **Update my visual identity,** or "update Source file 11." Check their `brand` folder, then take the first that fits:
+   - **They attach or describe a design they made:** follow "Bring back a design" under "Other modes."
+   - **`brand/design-brief.md` exists and 11 has no approved palette and fonts yet** (whatever its direction line says): they want the brief turned into a look. Start at once, with no questions or options first. Codex, or Claude Code in a terminal: follow "Build the look here" in Phase 4, step 5 of `references/after-the-interview.md`. Claude Code (desktop app), Cowork and chat apps: give the step 5 hand-off message again.
+   - **No visual identity worked out yet, or they say they want a different direction or to redo the look:** run section 11 of `references/interview.md` on its own, then Phase 4 steps 4-5, then update 11 (see "Update mode").
 5. **Anything else:** a new interview. If their folder already has `status.md`, read it first: unfinished, offer to resume; Phase 3 complete, go to Phase 4; everything complete, ask whether they want to update a file or start a new Source (never overwrite the old one). Otherwise start below.
 
 ## The flow
