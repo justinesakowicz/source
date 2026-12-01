@@ -120,6 +120,17 @@ In Claude Code, run these two commands:
 
 Then start a new session. Updates come through `/plugin` when this repo changes. Installed this way, the command is `/source:source`; "build my Source" works the same. [VERIFY: whether `/plugin` works when typed in the desktop app's Code tab.]
 
+### Codex plugin
+
+In a terminal, run these two commands:
+
+```
+codex plugin marketplace add justinesakowicz/source
+codex plugin add source@source-skills
+```
+
+Then run `codex` inside your Source folder and say **build my Source**. Installed this way, the skill is listed as `source:source`. To get updates when this repo changes, run `codex plugin marketplace upgrade`. [VERIFY: whether `$source:source` starts it directly, and whether the upgrade also refreshes the installed plugin.]
+
 ### Copy the skill folder yourself
 
 ```
@@ -130,7 +141,7 @@ cp -R source/skills/source ~/.claude/skills/
 
 You should end up with `~/.claude/skills/source/SKILL.md`. On Windows, the folder is `C:\Users\[your name]\.claude\skills\`. [VERIFY] In a terminal, start it by running `claude` inside your Source folder.
 
-### Codex
+### Codex, copying the folder yourself
 
 ```
 git clone https://github.com/justinesakowicz/source.git
