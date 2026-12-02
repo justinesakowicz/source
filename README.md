@@ -155,3 +155,9 @@ Or ask Codex's built-in installer: `$skill-installer install https://github.com/
 ### Claude Cowork
 
 Cowork uses the skills on your Claude account. Download this repo (green **Code** button, then **Download ZIP**), unzip it, and zip up just the `skills/source` folder. In the Claude desktop app, turn on code execution in **Settings > Capabilities**, then go to **Customize > Skills**, click **+**, then **Create skill > Upload a skill**, and choose your zip. [VERIFY: current menu path] Then start a Cowork task, add your **[Your business] Source** folder, and say "build my Source."
+
+## License
+
+SOURCE is free to use for your own business, and free to share, with credit to Justine Sakowicz. You can't sell it or include it in something you sell. It's licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); see `LICENSE`.
+
+The files SOURCE makes for you about your business are yours to use however you like.

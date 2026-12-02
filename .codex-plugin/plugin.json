@@ -2,11 +2,17 @@
   "name": "source",
   "version": "0.1.0",
   "description": "An interview that turns what you know about your business into your Source, a set of marketing files, plus the main instructions file for your marketing agent.",
+  "license": "CC-BY-NC-4.0",
   "author": {
     "name": "Justine Sakowicz"
   },
   "repository": "https://github.com/justinesakowicz/source",
-  "keywords": ["marketing", "brand voice", "positioning", "interview"],
+  "keywords": [
+    "marketing",
+    "brand voice",
+    "positioning",
+    "interview"
+  ],
   "skills": "./skills/",
   "interface": {
     "displayName": "SOURCE",
@@ -14,8 +20,13 @@
     "longDescription": "A long, structured interview that builds your Source: plain markdown files any AI reads before doing marketing for your business, plus the main instructions file for your AI employee.",
     "developerName": "Justine Sakowicz",
     "category": "Productivity",
-    "capabilities": ["Interactive", "Write"],
-    "defaultPrompt": ["Build my Source"],
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Build my Source"
+    ],
     "screenshots": []
   }
 }
