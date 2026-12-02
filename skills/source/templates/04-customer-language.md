@@ -1,6 +1,6 @@
 # 04 Customer Language: [Business name]
 
-Fed by (template note, leave out of the file): 3.15 and 6.5 customer quotes, the research pass, every section's own words, Phase 4 step 1 picks.
+Fed by (template note, leave out of the file): 3.15 and 6.5 customer quotes, the research pass, every section's own words, Phase 3 step 1 picks.
 
 How to use this file: read it before writing any copy, caption, ad, email, page or reply. Use these words before your own.
 Every quote is labelled: "customer"; "tester" (tried it, didn't pay); "market language (not your customers)" (strangers online: never a testimonial); "as remembered by founder" (paraphrase: never in quote marks). About 40 quotes max. Permissions live in 06.

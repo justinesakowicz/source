@@ -2,13 +2,13 @@
 
 Your AI employee doesn't know your business. So every time you use it, it feels like it's meeting you for the first time, and you get the same generic output everyone else gets.
 
-This is a free skill for Claude Code, Codex and Claude Cowork. It runs a long, structured interview about your business, your customer, your story, how you sound and how you look, then translates it into strategic marketing and branding documents: plain markdown files: your Source. Load those files into any AI you use, and your AI employee starts the job already knowing what a good Senior Brand Strategist would know after a month with you.
+This is a free skill for Claude Code, Codex and Claude Cowork. It runs a long, structured interview about your business, your customer, your story and how you sound, then translates it into strategic marketing and branding documents: plain markdown files: your Source. Load those files into any AI you use, and your AI employee starts the job already knowing what a good Senior Brand Strategist would know after a month with you.
 
 Built by Justine Sakowicz.
 
 ## What you get
 
-About 60 to 90 minutes, in four phases, and at the end a folder of plain `.md` files any AI can read, plus a visual audit you can open right in the app and a design brief for your look:
+About 60 to 90 minutes, in three phases, and at the end a folder of plain `.md` files any AI can read:
 
 | File | What's in it |
 |---|---|
@@ -23,7 +23,6 @@ About 60 to 90 minutes, in four phases, and at the end a folder of plain `.md` f
 | 08 | Positioning and key messaging: what your customers need to hear, in your brand voice |
 | 09 | Content and channels, including your point of view and what you never talk about |
 | 10 | Decisions and learnings, so your AI employee stops reopening settled calls |
-| 11 | Visual identity: an audit of the look you have now, then either that look tidied into a system or a design brief you take to Claude Design (or any design tool) to make a new one, then bring back |
 
 ### What you get: the SOURCE structure
 
@@ -36,20 +35,20 @@ The marketing files map to six letters:
 - **C, Competition:** 05
 - **E, Examples:** 07 Brand voice and 09 Content
 
-Plus 00 (your agent's instructions), 10 (decisions) and 11 (visual identity).
+Plus 00 (your agent's instructions) and 10 (decisions).
 
 ## How the interview works
 
-- It runs in four phases. 1, Tell me about your business: the business, your story, the people you serve, your offers, competitors, proof, goals, your point of view, your brand voice and your key messages. 2, How your brand looks: what you have and what you love and hate about it. 3, Set up your AI employee: how you want to work together, then it makes your files. 4, Train your AI employee: in a fresh session, you see first drafts from your AI employee (samples, your positioning, a visual audit and a design brief) and react, and your picks update the files.
+- It runs in three phases. 1, Tell me about your business: the business, your story, the people you serve, your offers, competitors, proof, goals, your point of view, your brand voice and your key messages. 2, Set up your AI employee: how you want to work together, then it makes your files. 3, Train your AI employee: in a fresh session, you see first drafts from your AI employee (samples and your positioning) and react, and your picks update the files.
 - Each section opens with a short note on what that part of marketing is and why it matters, then shows all its questions at once, numbered. You answer them in one go, by number. "Skip" is a fine answer.
 - Where it can find the answer itself (your offers and prices on your website, say), it reads it and asks you to confirm instead.
 - Talk, don't type. Typing makes you edit yourself into polite answers that sound like everyone else. Talking gets the real version. Wispr Flow works in any text box, including the Claude app. Use this link for a free month of Wispr Flow Pro: https://wisprflow.ai/r?JUSTINE137 [VERIFY: confirm the terms in her Flow app]. Your computer's built-in dictation works too.
-- It asks follow-ups where an answer is thin, reads what real customers in your market say online (if your AI tool can search), then makes every file. Your positioning and key messages start as a draft you react to in Phase 4.
+- It asks follow-ups where an answer is thin, reads what real customers in your market say online (if your AI tool can search), then makes every file. Your positioning and key messages start as a draft you react to in Phase 3.
 - It never invents facts, prices, quotes or results. Anything it doesn't know is marked `[TO CONFIRM]`.
 - You can stop any time. It keeps notes as it goes, so you can pick up where you left off.
 - Your agent's main file tells it to keep your Source current: when a price changes or a new kind of customer shows up, it names the files that need updating and offers the change. It asks before changing anything.
 
-Handy to have open: your website or bio, your price list, your logo file, screenshots of your homepage, a few emails, posts and any ads, anything customers have said (reviews, DMs, emails) and a few things you've written.
+Handy to have open: your website or bio, your price list, a few emails, posts and any ads, anything customers have said (reviews, DMs, emails) and a few things you've written.
 
 ## Install: the Claude desktop app
 
@@ -82,11 +81,11 @@ Claude downloads SOURCE and puts it where the app looks for skills. It asks your
 
 The first thing it asks: is this your first marketing agent, or are you building a more specific one? Answer, and it takes it from there.
 
-To share a file (your logo, a screenshot), drag it into the chat or use the **+** button by the message box. When it makes a page for you, like your visual audit, it gives you a path: click it to open the page right in the app.
+To share a file (a screenshot, a price list), drag it into the chat or use the **+** button by the message box.
 
 ## After the interview
 
-At the end of Phase 3 it gives you a short prompt to paste into a new session: click **+ New**, pick the same folder, set Accept edits, and paste it. That starts Phase 4, where you train your AI employee. After that, just work with it: ask for something real, like an email sequence for your next offer. If anything comes back generic, find the file it should have used, look for lines marked `[THIN]` or `[TO CONFIRM]`, and firm those up first: say **update Source file** with its number (like "update Source file 04").
+At the end of Phase 2 it gives you a short prompt to paste into a new session: click **+ New**, pick the same folder, set Accept edits, and paste it. That starts Phase 3, where you train your AI employee. After that, just work with it: ask for something real, like an email sequence for your next offer. If anything comes back generic, find the file it should have used, look for lines marked `[THIN]` or `[TO CONFIRM]`, and firm those up first: say **update Source file** with its number (like "update Source file 04").
 
 Stopped partway? Click **+ New**, pick the same folder and say **resume**. It picks up from `status.md`, a small file it keeps in your folder.
 

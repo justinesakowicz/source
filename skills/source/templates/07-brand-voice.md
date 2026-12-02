@@ -1,6 +1,6 @@
 # 07 Brand Voice: [Business name]
 
-Fed by (template note, leave out of the file): 9 Brand Voice (words, feelings, scales, humor, scan rules, quick picks, must use, off-limits, writing to keep), 8 Point of View, the words in 11.4-11.7, Phase 4 step 1 (contradiction picks, banned words) and step 2 (how we persuade, critique rules, approved samples).
+Fed by (template note, leave out of the file): 9 Brand Voice (words, feelings, scales, humor, scan rules, quick picks, must use, off-limits, writing to keep), 8 Point of View, what they've already put out (9.10), Phase 3 step 1 (contradiction picks, banned words) and step 2 (how we persuade, critique rules, approved samples).
 
 How to use this file: check every public line against the banned words, the must-use words, the mechanics, the scales and the scan rules. Use decided words. When unsure, match the samples and every file's "how you said it."
 Markers: `[TO CONFIRM]` ask first; `[THIN]` never a selling point; private sections stay out of public copy.
@@ -42,7 +42,7 @@ Read this when: writing an email or sequence, a sales or landing page, social po
 [Product names as written, terms the founder owns, sign-offs, required spellings and punctuation.]
 
 ### Brand voice: words we never use
-[Only what the founder confirmed: off-limits words, phrases and punctuation, plus the AI-sounding words they banned in Phase 4.]
+[Only what the founder confirmed: off-limits words, phrases and punctuation, plus the AI-sounding words they banned in Phase 3.]
 
 ## Brand voice: sentence traits
 [Openings, rhythm, address, sign-off: whatever the scales, mechanics and samples show.]
@@ -51,7 +51,7 @@ Read this when: writing an email or sequence, a sales or landing page, social po
 1. "[line]" - where it runs: - what makes it ours:
 
 ## Brand voice: how we persuade
-[From the Phase 4 samples: which persuasion principle to lead with, then, use lightly and avoid (a customer's story, exact details, the after, what you'd lose, who the customer is), each with the words that settled it. Their taste, to retest once real results come in. Every piece leads with the top one or two, never all of them.]
+[From the Phase 3 samples: which persuasion principle to lead with, then, use lightly and avoid (a customer's story, exact details, the after, what you'd lose, who the customer is), each with the words that settled it. Their taste, to retest once real results come in. Every piece leads with the top one or two, never all of them.]
 Never: invented numbers, testimonials or credentials; urgency without a real limit; a teaser with no payoff.
 
 ## Brand voice: what the sample critique taught us

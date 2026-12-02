@@ -1,6 +1,6 @@
 # 10 Decisions & Learnings: [Business name]
 
-Fed by (template note, leave out of the file): 12.8 already decided, calls made while making the files, and every pick made in Phase 4.
+Fed by (template note, leave out of the file): 11.8 already decided, calls made while making the files, and every pick made in Phase 3.
 
 How to use this file: read it before proposing any new work, plan, campaign or strategy. Decided calls are closed unless I reopen them. The log beats general best practice. What worked before this file started lives in 09 (Content: what's worked, and what hasn't). Never invent or round a result.
 
@@ -11,7 +11,7 @@ Read this when: writing an email or sequence, a sales or landing page, social po
 ## Decisions: settled, do not reopen
 | Date | Decision | Why | From |
 |---|---|---|---|
-[Seeded from the interview's decisions already made, calls made while making the files, and the founder's picks on voice, messaging and look.]
+[Seeded from the interview's decisions already made, calls made while making the files, and the founder's picks on voice and messaging.]
 
 ## Decisions: rules we've learned
 [Promoted from the log once the same thing has happened twice. Empty until then.]

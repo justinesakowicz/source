@@ -8,34 +8,33 @@ Section numbers are the interview's (`interview.md`); "3.2" is section 3, questi
 
 | File | Output name | Template | Fed by |
 |---|---|---|---|
-| 00 | `CLAUDE.md`, `AGENTS.md` or `00-ai-cmo-instructions.md` (by platform and agent; see "Phase 3, step 5" in `after-the-interview.md`) | `templates/00-agent-instructions.md` | 12 (how to work with me), plus a summary of 01-11 |
+| 00 | `CLAUDE.md`, `AGENTS.md` or `00-ai-cmo-instructions.md` (by platform and agent; see "Phase 2, step 5" in `after-the-interview.md`) | `templates/00-agent-instructions.md` | 12 (how to work with me), plus a summary of 01-10 |
 | 01 | `01-about-you.md` | `templates/01-about-you.md` | 2 Founder Story, 6.2 credentials, 8.1 |
 | 02 | `02-business-and-offers.md` | `templates/02-business-and-offers.md` | 1, 4 Offers and Pricing, 7.1-7.4, 10.1 |
 | 03 | `03-target-consumer.md` (B2C) or `03-ideal-customer-profile.md` (B2B) | `templates/03-target-consumer-or-icp.md` | 3 Target Consumer / ICP, 1.3 |
 | 04 | `04-customer-language.md` | `templates/04-customer-language.md` | 3.15, 6.5, the research pass, every section's own words |
 | 05 | `05-competitors-and-alternatives.md` | `templates/05-competitors-and-alternatives.md` | 5 Competitive Landscape, the research pass |
 | 06 | `06-proof.md` | `templates/06-proof.md` | 6 Proof and Expertise, 1.4 |
-| 07 | `07-brand-voice.md` | `templates/07-brand-voice.md` | 9 Brand Voice, 8 Point of View, 11.4-11.7 (the words), Phase 4 steps 1-2 |
-| 08 | `08-positioning-and-key-messaging.md` | `templates/08-positioning-and-key-messaging.md` | 10 Key Messaging, 5, 6, 3, the research pass; drafted in Phase 3, signed off in Phase 4 step 3 |
+| 07 | `07-brand-voice.md` | `templates/07-brand-voice.md` | 9 Brand Voice, 8 Point of View, Phase 3 steps 1-2 |
+| 08 | `08-positioning-and-key-messaging.md` | `templates/08-positioning-and-key-messaging.md` | 10 Key Messaging, 5, 6, 3, the research pass; drafted in Phase 2, signed off in Phase 3 step 3 |
 | 09 | `09-content-and-channels.md` | `templates/09-content-and-channels.md` | 7 Goals, Growth and Channels, 8 Point of View |
-| 10 | `10-decisions-and-learnings.md` | `templates/10-decisions-and-learnings.md` | 12.8, plus every call made in Phase 4 |
-| 11 | `11-visual-identity.md` | `templates/11-visual-identity.md` | 11 Visual Identity, Phase 4 steps 4-5 |
+| 10 | `10-decisions-and-learnings.md` | `templates/10-decisions-and-learnings.md` | 11.8, plus every call made in Phase 3 |
 
-Phase 4 also makes `brand/visual-audit.html` from `templates/visual-audit.html` (step 4) and, for a light refresh or full overhaul, `brand/design-brief.md` (step 5), plus `brand/style-board.html` on Codex or Claude Code in a terminal. Neither is part of a Source file, and neither are the working files `status.md`, `interview-notes.md` and `existing-materials.md`. The audit is the only HTML the skill makes. Fill every `{{...}}` placeholder, repeat each `REPEAT` block once per item, and remove the comments.
+The working files `status.md`, `interview-notes.md` and `existing-materials.md` are not part of the Source.
 
 Keep every heading the template names. A section with nothing to fill goes to that file's open gaps, never filler.
 
-## Lines Phase 4 fills
+## Lines Phase 3 fills
 
-Files are made at the end of Phase 3, before Phase 4. Until Phase 4 is done:
-- 08 carries `Status: DRAFT, for review in Phase 4` under "Last updated." Phase 4 step 3 removes it.
-- 07's decisions on what's out there, how we persuade, and sample-critique rules say "Set in Phase 4." 11's chosen direction and anything that depends on it say "Chosen in Phase 4."
-- Each of those is listed in the file's open gaps. Phase 4 step 6 clears them.
+Files are made at the end of Phase 2, before Phase 3. Until Phase 3 is done:
+- 08 carries `Status: DRAFT, for review in Phase 3` under "Last updated." Phase 3 step 3 removes it.
+- 07's decisions on what's out there, how we persuade, and sample-critique rules say "Set in Phase 3."
+- Each of those is listed in the file's open gaps. Phase 3 step 4 clears them.
 
 ## Format (some AIs read files in small pieces, so every piece must stand alone)
 
 - **Line 1:** `# NN Topic: Business name`. Under it: `Last updated:`, `Market:` (B2C or B2B), and `Read this when:` with the jobs the file serves.
-- **Headings:** every `##` and `###` heading starts with the file's topic, then names its content: `## Brand voice: words we never use`, never `## Word bank`. Topics: the agent title for 00 ("AI CMO" for a first agent, or their words for a more specific one, like "Email marketer"), About, Business, Customer, Customer language, Competitors, Proof, Brand voice, Positioning, Content, Decisions, Visual identity.
+- **Headings:** every `##` and `###` heading starts with the file's topic, then names its content: `## Brand voice: words we never use`, never `## Word bank`. Topics: the agent title for 00 ("AI CMO" for a first agent, or their words for a more specific one, like "Email marketer"), About, Business, Customer, Customer language, Competitors, Proof, Brand voice, Positioning, Content, Decisions.
 - **Every file ends with** `## [Topic]: how you said it` (5-15 of their phrases, word for word), `## [Topic]: private, never in public copy` and `## [Topic]: open gaps`.
 - `##` and `###` only, never deeper.
 - **No pointing outside a section:** never "see above," "as mentioned," or "this" meaning something elsewhere. Name the thing; cross-references name file and section: "(06 Proof: testimonials)".
@@ -69,7 +68,7 @@ Every marker also appears in that file's open gaps. Don't use `[GENERIC]`; it's 
 
 ## Private-facts check
 
-Phase 3, step 3, before any file is made: list every name, family detail, health detail, revenue figure, sales or customer count, age, lost deal and story moment from the interview that isn't already marked public or private. Show it as one numbered list and ask them to answer in one go: may AIs use each in public copy, yes or no? Use their Founder Story answer about what's fair game (2.7) to pre-fill, and say so.
+Phase 2, step 3, before any file is made: list every name, family detail, health detail, revenue figure, sales or customer count, age, lost deal and story moment from the interview that isn't already marked public or private. Show it as one numbered list and ask them to answer in one go: may AIs use each in public copy, yes or no? Use their Founder Story answer about what's fair game (2.7) to pre-fill, and say so.
 
 Every "no" goes in the `private, never in public copy` section of the file it belongs to. In 01, label each story moment public or private. The main file's private section holds the 5 most damaging items, plus the line "Every file's private section also applies," plus "Private means out of public copy, not out of your reasoning."
 

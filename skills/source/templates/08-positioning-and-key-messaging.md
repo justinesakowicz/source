@@ -1,12 +1,12 @@
 # 08 Positioning & Key Messaging: [Business name]
 
-Fed by (template note, leave out of the file): 10 Key Messaging, 5, 6, 3, the research pass. Drafted in Phase 3, signed off in Phase 4 step 3.
+Fed by (template note, leave out of the file): 10 Key Messaging, 5, 6, 3, the research pass. Drafted in Phase 2, signed off in Phase 3 step 3.
 
 How to use this file: lead with the core message, one pillar per piece, with its proof. Every piece carries at least one key message. Answer objections only as written here. Never revive a rejected option.
 Markers: `[TO CONFIRM]` ask first; `[NEEDS PROOF]` never leads; `[THIN]` never a selling point; private sections stay out of public copy.
 
 Last updated: [date]
-Status: DRAFT, for review in Phase 4 [delete this line once the founder signs off]
+Status: DRAFT, for review in Phase 3 [delete this line once the founder signs off]
 Market: [B2C / B2B]
 Read this when: writing an email or sequence, a sales or landing page, social posts and captions, an ad, or an about page or bio; answering an objection; planning a launch; answering a strategy question; any other job.
 

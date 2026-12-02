@@ -1,29 +1,28 @@
 # The interview
 
-Phases 1, 2 and 3 live here: twelve sections of questions. What happens after section 12 (the follow-up pass, research, writing the files, the hand-off) and all of Phase 4 live in `after-the-interview.md`.
+Phases 1 and 2 live here: eleven sections of questions. What happens after section 11 (the follow-up pass, research, writing the files, the hand-off) and all of Phase 3 live in `after-the-interview.md`.
 
 | Phase | Sections |
 |---|---|
 | Phase 1: Tell me about your business | 1 Business Overview, 2 Founder Story, 3 Target Consumer / Ideal Customer Profile (ICP), 4 Offers and Pricing, 5 Competitive Landscape, 6 Proof and Expertise, 7 Goals, Growth and Channels, 8 Point of View, 9 Brand Voice, 10 Key Messaging |
-| Phase 2: How your brand looks | 11 Visual Identity |
-| Phase 3: Set up your AI employee | 12 Working with your AI employee, then the steps in `after-the-interview.md` |
+| Phase 2: Set up your AI employee | 12 Working with your AI employee, then the steps in `after-the-interview.md` |
 
 Question references read section.question: "3.2" is section 3, question 2.
 
 ## How every section runs
 
 - **Open each phase** with its one-line announcement (given at the top of each phase below), then section by section.
-- **Open each section the same way:** its number and title, the plain line under it, then the "Why it matters" note word for word. Then **every question at once, numbered.** They answer in one go, by number. Sections 3 and 11 run in two screens; each screen's questions show at once.
+- **Open each section the same way:** its number and title, the plain line under it, then the "Why it matters" note word for word. Then **every question at once, numbered.** They answer in one go, by number. Section 3 runs in two screens; each screen's questions show at once.
 - **Never show the screen labels.** "Screen 1" and "screen 2" are for you. The buyer only ever sees the section number and title, then the questions.
 - **Section 3's title** reads "Target Consumer" for B2C and "Ideal Customer Profile (ICP)" for B2B, set by their answer to 1.3. If they serve both, use the one they said marketing should focus on first.
 - **Market and stage.** From section 2 on, show only the versions that fit: a `(B2B: ...)` version replaces the plain one for B2B; a `[Pre-launch: ...]` version replaces it before the first sale (1.4). In B2B, say "client" for "customer." A `[Chat apps: ...]` version replaces the plain one when you can't read or write their folder. Show questions without the brackets or labels.
 - **Questions are fixed.** Never add, drop or reword a question. Only two things adapt to earlier answers:
   - **Named slots.** A slot is written in curly braces, like `{top segment}` or `{top offer}`. Fill it with the confirmed name for that thing. For customer segments, that's the clean name they confirmed after section 3, screen 1, never their raw wording. If nothing is named yet, use the plain words inside the braces.
   - **More than one customer segment.** Never ask a question once per segment, and never show a/b pairs. Screen 2 of section 3 is asked once, about the top-ranked segment. Its last question covers how the others differ. "Add a segment" at any time runs screen 2 for another segment (see "Update mode" in `after-the-interview.md`).
-- **Pull before you ask.** If they gave a website or pasted material and you can read it, read it before the next section: offers, prices, the about page, testimonials, colors. Anything you found becomes a one-line confirm. Ask only for what you couldn't find.
+- **Pull before you ask.** If they gave a website or pasted material and you can read it, read it before the next section: offers, prices, the about page, testimonials. Anything you found becomes a one-line confirm. Ask only for what you couldn't find.
 - **Answers are dictated** and messy. Pull out the specifics; never ask them to tidy up. Query a dictation slip only if it changes a price, name or number.
 - **Don't re-ask.** If an earlier answer, pasted material or one of their existing Source files covers a question, replace it with one line: "From your site: [fact]. Still right?" That one line still carries the question's number.
-- **No follow-ups during the sections.** Note thin, missing or contradictory answers for the follow-up pass in Phase 3. The one exception: when they're stuck.
+- **No follow-ups during the sections.** Note thin, missing or contradictory answers for the follow-up pass in Phase 2. The one exception: when they're stuck.
 - **After each section:** save the notes, then one line: "Section 3 saved. Here's 4." No recap, no praise. At the end of a phase: "Phase 1 done." then the next phase's announcement.
 - **Stuck** ("I don't know," "not sure," "what do you mean"): show two example answers from very different businesses, then ask again. Never answer for them.
 - **Collect their phrases** that sound most like them, word for word, for each file's "how you said it."
@@ -46,7 +45,7 @@ Example. They say: "I help busy moms get healthy."
 
 # Phase 1: Tell me about your business
 
-Announce: "Phase 1 of 4: Tell me about your business. Ten sections, all talking. Nothing to react to yet."
+Announce: "Phase 1 of 3: Tell me about your business. Ten sections, all talking. Nothing to react to yet."
 
 ## Section 1: Business Overview
 
@@ -225,72 +224,27 @@ Why it matters: "Brand voice is the personality that comes through in how your b
 7. Must use. Words, phrases, spellings or punctuation your AI employee should always use: product names written a certain way, terms you own, how you sign off.
 8. Off-limits. Words, phrases or punctuation it should never use, and anything that makes you wince when you see it in marketing.
 9. What's something you've written for your business that you'd keep forever? Share as many as you like.
+10. What you've already put out: your website pages, two or three emails, a few recent posts, any ads. Paste them, give links, or drag in screenshots. For each, what do you love and what do you hate about the words? [None yet: say so.]
 
 Notes for you (not shown to them):
-- Their current branding gets collected in Phase 2 (11.4-11.7), words and look in one pass. Don't ask for it here.
+- Copy the words of every page, email, post and ad they share (or that you open from a link) into `existing-materials.md`, word for word, with what they love and hate about each. For a screenshot, transcribe the words you can read.
 
 ## Section 10: Key Messaging
 
 Plain: "What your customer needs to hear before they choose you."
 
-Why it matters: "Key messages are the few things your customer needs to hear, believe and remember before they choose you. Everything your AI employee makes should carry at least one of them. Your answers here are the raw material. In Phase 4 you'll see them drafted in your brand voice and react."
+Why it matters: "Key messages are the few things your customer needs to hear, believe and remember before they choose you. Everything your AI employee makes should carry at least one of them. Your answers here are the raw material. In Phase 3 you'll see them drafted in your brand voice and react."
 
 1. What do you want the business to have a reputation for? The thing a happy customer says when they recommend you to a friend. [Pre-launch: the thing you hope your first customers say.]
 2. What does your customer need to believe, or hear, before they buy?
 3. What do they need to stop believing?
 4. If you could put one message on a billboard, what would it say?
 
-# Phase 2: How your brand looks
+# Phase 2: Set up your AI employee
 
-Announce: "Phase 2 of 4: How your brand looks. Still just you talking: what you have, what you love and hate about it, and where you want it to go."
+Announce: "Phase 2 of 3: Set up your AI employee. One more section on how you want to work together. Then I'll check a few things with you, research your market, and build your Source."
 
-## Section 11: Visual Identity
-
-Plain: "What you have now, what you love and hate about it, and where you want it to go."
-
-Why it matters: "Visual identity is the set of choices that make your brand recognizable before anyone reads a word: your logo, colors, fonts, and how they're used together. Consistency does most of the work: a decent look used the same way everywhere beats a great one used differently on every post. This part collects everything customer-facing you've put out, the words and the look together, so I can spot what holds together and where it could be more consistent. You'll see what I find in Phase 4."
-
-First, ask question 1 on its own and wait:
-
-1. Do you have an existing visual or brand identity: a logo, colors or fonts you use on purpose?
-
-- **Yes:** ask, "Do you want to reassess it now, or skip this part? Skipping is fine. Your Source will record your current look as it is, and you can come back to it any time by saying 'update my visual identity.'" Skip: save the notes ("Section 11: skipped, current look kept" and `Phase 2: skipped`) and go to Phase 3. Reassess: show screen 1.
-- **No:** show screen 1.
-
-### Section 11, screen 1: what you have, and what you love and hate about it
-
-2. Your logo: drag the file into the chat or use the + button, the biggest and cleanest version you have (SVG or PNG is best). I'll save it in your `brand` folder. [Chat apps: attach it here.] No logo yet? Say so.
-3. Your brand colors and fonts, if you know them: hex codes, font names, or just "the dark green on my site." Skip is fine; I'll read them off your logo and screenshots.
-4. Your website: a full screenshot of your homepage, plus your other key pages (About, a sales page, anything people land on). Drag the screenshots into the chat (or use +), or give me links. For each page, what do you love, and what do you hate, about both the words and the look? [No website: say so.]
-5. Your emails: two or three you've sent, screenshots or pasted. For each one, what do you love and what do you hate, words and look? [No emails yet: say so.]
-6. Your social media: three to five recent posts, screenshots or links. For each one, what do you love and what do you hate, words and look?
-7. Any ads you've run, and anything printed: flyers, cards, packaging, signs. For each, what do you love and what do you hate, words and look? [None: say so.]
-
-[No website, emails or posts at all: whatever exists, even a text to a friend, and what you love and hate about it.]
-
-Notes for you (not shown to them):
-- A dragged file arrives as a file path or as an attached image. A path: copy the file into `brand/` in their folder, keep its name, and say back in one line what you received (the name and what it is). An image with no path: ask once where the file lives; still nothing, note it in 11's open gaps and carry on. Save the homepage screenshot as `brand/homepage` plus its extension.
-- Copy the words of every page, email, post and ad they share (or that you open from a link) into `existing-materials.md`, word for word, with what they love and hate about each. For an image, transcribe the words you can read. Add each image to the list at the end of that file.
-- Open every link and screenshot before screen 2. If you can't see images or browse, ask them to describe each piece in a line or two (colors, fonts, what's on it) and work from that, saying so on the audit page in Phase 4.
-
-### Section 11, screen 2: where you want it to go
-
-Plain: "Still ideas, not reactions. Looks you love, from anywhere, tell me more than adjectives do."
-
-8. Two or three websites or brands whose look you love, any industry, with links. For each: what exactly do you love? The colors, the type, the photos, the layout, how it feels.
-9. How should someone feel in the first two seconds of seeing your site or a post? Use your customers' words if you can.
-10. Your photos and images: what do the best ones look like? Do people appear in them: faces, hands, nobody?
-11. Three things that should never appear in your visuals.
-
-Notes for you (not shown to them):
-- If you can browse, open each site they love. Take only the quality they named; never copy a site's look, layout, images or code.
-- Nothing at all (no logo, no website, no assets): note it. Phase 4 skips the audit and treats it as a full overhaul.
-
-# Phase 3: Set up your AI employee
-
-Announce: "Phase 3 of 4: Set up your AI employee. One more section on how you want to work together. Then I'll check a few things with you, research your market, and build your Source."
-
-## Section 12: Working with your AI employee
+## Section 11: Working with your AI employee
 
 For a more specific agent, the title reads "Working with your AI employee, your [Agent title]."
 
@@ -316,4 +270,4 @@ Only when they're building a more specific agent, add:
 
 12. **Its job.** What should your [Agent title] own, and where does its job stop? What should it hand back to you or to your other agent?
 
-After section 12, follow `after-the-interview.md` from "Phase 3, step 1."
+After section 11, follow `after-the-interview.md` from "Phase 2, step 1."
